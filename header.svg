@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="566" viewBox="0 0 900 566" role="img" aria-label="Franco Aseglio. Focus: DevOps, Cloud, CI/CD, Containers. Education: Computer Science, bachelor degree. Junior Cloud and DevOps engineer: 8 lab series, 117 labs, 857 quiz questions, learning in public.">
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+  </style>
+  <rect width="900" height="566" rx="14" fill="#1e1e2e"/>
+  <path d="M0 14a14 14 0 0 1 14-14h872a14 14 0 0 1 14 14v26H0z" fill="#181825"/>
+  <circle cx="28" cy="20" r="6" fill="#f38ba8"/>
+  <circle cx="50" cy="20" r="6" fill="#f9e2af"/>
+  <circle cx="72" cy="20" r="6" fill="#a6e3a1"/>
+  <text xml:space="preserve" x="450" y="25" text-anchor="middle" class="m" font-size="13" fill="#6c7086">zsh</text>
+
+  <text xml:space="preserve" x="36" y="70" class="m" font-size="18"><tspan fill="#89b4fa">~</tspan><tspan fill="#a6e3a1"> $ </tspan><tspan fill="#cdd6f4">whoami</tspan></text>
+  <text xml:space="preserve" x="36" y="122" class="m" font-size="46" font-weight="700" fill="#cba6f7">Franco Aseglio</text>
+  <text xml:space="preserve" x="36" y="166" class="m" font-size="18"><tspan fill="#89b4fa">~</tspan><tspan fill="#a6e3a1"> $ </tspan><tspan fill="#cdd6f4">bat ./focus</tspan></text>
+  <text xml:space="preserve" x="36" y="194" class="m" font-size="16"><tspan fill="#6c7086">───────┬────────────────────────────────────────────</tspan></text>
+  <text xml:space="preserve" x="36" y="216" class="m" font-size="16"><tspan fill="#6c7086">       │ </tspan><tspan fill="#cdd6f4">File: </tspan><tspan fill="#cdd6f4" font-weight="700">focus</tspan></text>
+  <text xml:space="preserve" x="36" y="238" class="m" font-size="16"><tspan fill="#6c7086">───────┼────────────────────────────────────────────</tspan></text>
+  <text xml:space="preserve" x="36" y="260" class="m" font-size="16"><tspan fill="#6c7086">   1   │ </tspan><tspan fill="#89b4fa">DevOps</tspan><tspan fill="#6c7086"> · </tspan><tspan fill="#94e2d5">Cloud</tspan><tspan fill="#6c7086"> · </tspan><tspan fill="#fab387">CI/CD</tspan><tspan fill="#6c7086"> · </tspan><tspan fill="#a6e3a1">Containers</tspan></text>
+  <text xml:space="preserve" x="36" y="282" class="m" font-size="16"><tspan fill="#6c7086">───────┴────────────────────────────────────────────</tspan></text>
+  <text xml:space="preserve" x="36" y="322" class="m" font-size="18"><tspan fill="#89b4fa">~</tspan><tspan fill="#a6e3a1"> $ </tspan><tspan fill="#cdd6f4">ls -lT ~/education/</tspan></text>
+  <text xml:space="preserve" x="36" y="350" class="m" font-size="16"><tspan fill="#cdd6f4">total 0</tspan></text>
+  <text xml:space="preserve" x="36" y="372" class="m" font-size="16"><tspan fill="#9399b2">drwxr-xr-x</tspan><tspan fill="#cdd6f4">  3 </tspan><tspan fill="#f9e2af">franco</tspan><tspan fill="#cdd6f4">  staff  </tspan><tspan fill="#a6e3a1"> 96 </tspan><tspan fill="#89b4fa">Nov  6 12:00:00 2026 </tspan><tspan fill="#f9e2af" font-weight="700">bachelor-degree</tspan></text>
+  <text xml:space="preserve" x="36" y="394" class="m" font-size="16"><tspan fill="#9399b2">drwxr-xr-x</tspan><tspan fill="#cdd6f4">  5 </tspan><tspan fill="#f9e2af">franco</tspan><tspan fill="#cdd6f4">  staff  </tspan><tspan fill="#a6e3a1">160 </tspan><tspan fill="#89b4fa">Sep 18 09:00:00 2023 </tspan><tspan fill="#f5c2e7" font-weight="700">computer-science</tspan></text>
+  <text xml:space="preserve" x="36" y="434" class="m" font-size="18"><tspan fill="#89b4fa">~</tspan><tspan fill="#a6e3a1"> $ </tspan><tspan fill="#cdd6f4">kubectl logs job/about</tspan></text>
+  <text xml:space="preserve" x="36" y="466" class="m" font-size="16"><tspan fill="#6c7086">21:16:01 </tspan><tspan fill="#89b4fa"> INFO </tspan><tspan fill="#fab387"> role     </tspan><tspan fill="#cdd6f4">Junior Cloud &amp; DevOps engineer</tspan></text>
+  <text xml:space="preserve" x="36" y="490" class="m" font-size="16"><tspan fill="#6c7086">21:16:02 </tspan><tspan fill="#89b4fa"> INFO </tspan><tspan fill="#fab387"> method   </tspan><tspan fill="#cdd6f4">write</tspan><tspan fill="#6c7086"> → </tspan><tspan fill="#cdd6f4">run end to end</tspan><tspan fill="#6c7086"> → </tspan><tspan fill="#cdd6f4">tear down clean</tspan></text>
+  <text xml:space="preserve" x="36" y="514" class="m" font-size="16"><tspan fill="#6c7086">21:16:02 </tspan><tspan fill="#89b4fa"> INFO </tspan><tspan fill="#fab387"> output   </tspan><tspan fill="#cba6f7">8</tspan><tspan fill="#cdd6f4"> series</tspan><tspan fill="#6c7086"> · </tspan><tspan fill="#cba6f7">117</tspan><tspan fill="#cdd6f4"> labs</tspan><tspan fill="#6c7086"> · </tspan><tspan fill="#cba6f7">857</tspan><tspan fill="#cdd6f4"> quiz questions</tspan></text>
+  <text xml:space="preserve" x="36" y="538" class="m" font-size="16"><tspan fill="#6c7086">21:16:03 </tspan><tspan fill="#a6e3a1"> DONE </tspan><tspan fill="#fab387"> status   </tspan><tspan fill="#a6e3a1">learning in public ▍</tspan></text>
+</svg>
