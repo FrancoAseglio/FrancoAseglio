@@ -37,7 +37,7 @@ FROM turin/italy:latest
 # how I work
 RUN automate --if "done it twice"
 RUN document --while learning
-RUN test   --by "breaking things on purpose"
+RUN test --by "breaking things on purpose"
 
 CMD ["ship", "--small", "--often"]
 ```
@@ -53,7 +53,8 @@ CMD ["ship", "--small", "--often"]
 | [**docker-lab-notes**](https://github.com/FrancoAseglio/docker-lab-notes) | `dockerfile` | Docker, from first container to multi-platform builds |
 | [**k8s-lab-notes**](https://github.com/FrancoAseglio/k8s-lab-notes) | `yaml` | Kubernetes, from Pods to RBAC, the API and security |
 | [**github-actions-lab-notes**](https://github.com/FrancoAseglio/github-actions-lab-notes) | `yaml` | GitHub Actions, from triggers to reusable workflows |
-| [**terraform-lab-notes**](https://github.com/FrancoAseglio/terraform-lab-notes) | `hcl` | Terraform, from state to modules and testing ![in progress](https://img.shields.io/badge/-in_progress-f9e2af?style=flat-square&labelColor=313244) |
+| [**terraform-lab-notes**](https://github.com/FrancoAseglio/terraform-lab-notes) | `hcl` | Terraform, from state to modules and testing |
+| [**ansible-lab-notes**](https://github.com/FrancoAseglio/ansible-lab-notes) | `yaml` | Ansible, from ad-hoc commands to roles and Vault ![in progress](https://img.shields.io/badge/-in_progress-f9e2af?style=flat-square&labelColor=313244) |
 
 <!-- Uncomment once the repo is pushed and public: delete the blank line above
      and the comment markers, so the rows join the table.
