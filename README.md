@@ -13,7 +13,7 @@
 | 01 | [**docker**](https://github.com/FrancoAseglio/docker-lab-notes) | `containers` | first container to multi-platform builds | 12 · 116 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 02 | [**k8s**](https://github.com/FrancoAseglio/k8s-lab-notes) | `containers` | Pods to RBAC, the API and security | 29 · 141 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 03 | [**github-actions**](https://github.com/FrancoAseglio/github-actions-lab-notes) | `ci/cd` | triggers to reusable workflows | 14 · 103 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
-| 04 | **jenkins** | `ci/cd` | setup wizard to delivery pipelines | 12 · 115 | ![pending](https://img.shields.io/badge/-pending-89dceb?style=flat-square&labelColor=313244) |
+| 04 | [**jenkins**](https://github.com/FrancoAseglio/jenkins-lab-notes) | `ci/cd` | setup wizard to delivery pipelines | 12 · 115 | ![pending](https://img.shields.io/badge/-pending-89dceb?style=flat-square&labelColor=313244) |
 | 05 | [**terraform**](https://github.com/FrancoAseglio/terraform-lab-notes) | `iac` | state to modules and testing | 14 · 83 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 06 | [**ansible**](https://github.com/FrancoAseglio/ansible-lab-notes) | `iac` | ad-hoc commands to roles and Vault | 12 · 91 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 07 | [**gitops**](https://github.com/FrancoAseglio/gitops-lab-notes) | `delivery` | Helm chart to Argo CD canary | 12 · 117 | ![running](https://img.shields.io/badge/-running-f9e2af?style=flat-square&labelColor=313244) |
