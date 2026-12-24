@@ -6,6 +6,12 @@
 
 <br>
 
+![release](https://img.shields.io/badge/latest_release-minishop-f5c2e7?style=flat-square&labelColor=313244)
+
+<a href="https://francoaseglio.github.io/minishop-path/"><img src="./minishop.png" alt="Minishop delivery path: a map of 12 stops from Node to Ansible" width="100%"></a>
+
+<br>
+
 ![build](https://img.shields.io/badge/job_1-build_·_lab--notes-a6e3a1?style=flat-square&labelColor=313244)
 
 | # | artifact | stage | from … to | labs · quiz | status |
@@ -72,6 +78,7 @@ Run  franco/profile@main                           trigger: push
 + [ OK ]  containers    docker, k8s                      12 + 29
 + [ OK ]  ci/cd         github-actions                        14
 + [ OK ]  iac           terraform, ansible               14 + 12
++ [ OK ]  release       minishop                      12 stops
 ! [ RUN ] ci/cd         jenkins                              ...
 ! [ RUN ] delivery      gitops                               ...
 ! [ RUN ] operations    observability                        ...
