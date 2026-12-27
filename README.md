@@ -8,7 +8,7 @@
 
 ![release](https://img.shields.io/badge/latest_release-minishop-f5c2e7?style=flat-square&labelColor=313244)
 
-<a href="https://francoaseglio.github.io/minishop-path/"><img src="./minishop-map-14.png" alt="Minishop delivery path: a map of 14 stops, from a local run to a one-click Jenkins pipeline" width="100%"></a>
+<a href="https://francoaseglio.github.io/minishop-path/"><img src="./minishop-home.png" alt="Minishop delivery path: a map of 14 stops, from a local run to a one-click Jenkins pipeline" width="100%"></a>
 
 <br>
 
@@ -78,10 +78,10 @@ Run  franco/profile@main                           trigger: push
 + [ OK ]  containers    docker, k8s                      12 + 29
 + [ OK ]  ci/cd         github-actions                        14
 + [ OK ]  iac           terraform, ansible               14 + 12
++ [ OK ]  operations    observability                         12
 + [ OK ]  release       minishop                      14 stops
 ! [ RUN ] ci/cd         jenkins                              ...
 ! [ RUN ] delivery      gitops                               ...
-! [ RUN ] operations    observability                        ...
 - [ ··· ] next          vault, supply-chain security      queued
 
 ────────────────────────────────────────────────────────────────
