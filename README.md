@@ -1,4 +1,4 @@
-<img src="./header.svg" alt="Franco Aseglio, DevOps, CI/CD and containers. Junior Cloud &amp; DevOps engineer: 8 lab series, 117 labs, 857 quiz questions, learning in public." width="100%">
+<img src="./header.svg" alt="Franco Aseglio, DevOps, CI/CD and containers. Junior Cloud &amp; DevOps engineer: 9 lab series, 129 labs, 1034 quiz questions, learning in public." width="100%">
 
 ![pipeline](https://img.shields.io/badge/pipeline-running-f9e2af?style=flat-square&labelColor=313244)
 ![branch](https://img.shields.io/badge/branch-main-89b4fa?style=flat-square&labelColor=313244)
@@ -19,11 +19,12 @@
 | 01 | [**docker**](https://github.com/FrancoAseglio/docker-lab-notes) | `containers` | first container to multi-platform builds | 12 · 116 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 02 | [**k8s**](https://github.com/FrancoAseglio/k8s-lab-notes) | `containers` | Pods to RBAC, the API and security | 29 · 141 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 03 | [**github-actions**](https://github.com/FrancoAseglio/github-actions-lab-notes) | `ci/cd` | triggers to reusable workflows | 14 · 103 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
-| 04 | [**jenkins**](https://github.com/FrancoAseglio/jenkins-lab-notes) | `ci/cd` | setup wizard to delivery pipelines | 12 · 115 | ![pending](https://img.shields.io/badge/-pending-89dceb?style=flat-square&labelColor=313244) |
+| 04 | [**jenkins**](https://github.com/FrancoAseglio/jenkins-lab-notes) | `ci/cd` | setup wizard to delivery pipelines | 12 · 115 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
 | 05 | [**terraform**](https://github.com/FrancoAseglio/terraform-lab-notes) | `iac` | state to modules and testing | 14 · 83 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
-| 06 | [**ansible**](https://github.com/FrancoAseglio/ansible-lab-notes) | `iac` | ad-hoc commands to roles and Vault | 12 · 91 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
-| 07 | [**gitops**](https://github.com/FrancoAseglio/gitops-lab-notes) | `delivery` | Helm chart to Argo CD canary | 12 · 117 | ![running](https://img.shields.io/badge/-running-f9e2af?style=flat-square&labelColor=313244) |
-| 08 | [**observability**](https://github.com/FrancoAseglio/observability-lab-notes) | `operations` | metrics to logs, traces and SLOs | 12 · 91 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
+| 06 | [**ansible**](https://github.com/FrancoAseglio/ansible-lab-notes) | `iac` | ad-hoc commands to roles and Vault | 12 · 127 | ![passed](https://img.shields.io/badge/-passed-a6e3a1?style=flat-square&labelColor=313244) |
+| 07 | [**gitops**](https://github.com/FrancoAseglio/gitops-lab-notes) | `delivery` | Helm chart to Argo CD canary | 12 · 117 | ![pending](https://img.shields.io/badge/-pending-89dceb?style=flat-square&labelColor=313244) |
+| 08 | [**observability**](https://github.com/FrancoAseglio/observability-lab-notes) | `operations` | metrics to logs, traces and SLOs | 12 · 91 | ![pending](https://img.shields.io/badge/-pending-89dceb?style=flat-square&labelColor=313244) |
+| 09 | [**linux-admin**](https://github.com/FrancoAseglio/linux-admin-lab-notes) | `systems` | shell tools to SELinux and boot recovery | 12 · 141 | ![running](https://img.shields.io/badge/-running-f9e2af?style=flat-square&labelColor=313244) |
 
 <br>
 
@@ -78,10 +79,11 @@ Run  franco/profile@main                           trigger: push
 + [ OK ]  containers    docker, k8s                      12 + 29
 + [ OK ]  ci/cd         github-actions                        14
 + [ OK ]  iac           terraform, ansible               14 + 12
-+ [ OK ]  operations    observability                         12
-+ [ OK ]  release       minishop                      14 stops
++ [ OK ]  release       minishop                        14 stops
 ! [ RUN ] ci/cd         jenkins                              ...
 ! [ RUN ] delivery      gitops                               ...
+! [ RUN ] operations    observability                        ...
+! [ RUN ] systems       linux-admin                          ...
 - [ ··· ] next          vault, supply-chain security      queued
 
 ────────────────────────────────────────────────────────────────
